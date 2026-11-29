@@ -19,9 +19,9 @@ doubles int w caution ..
 <div align="center">
 
 <a href="https://vchstrz.atabook.org/?page=1">
-  <img src="./Signata" width="40%">
+  <img src="./Signata" width="20%">
 </a>
-<img src="./Toro_heart" width="100">
+<img src="./Toro_heart" width="20%">
 
 <img src="./Fancy_divide" width="100%">
 
