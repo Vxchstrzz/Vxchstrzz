@@ -57,7 +57,7 @@ OTHER SITES !!!
   <img src="./Fancy_divide" width="100%">
 
 <br>
-my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾
+you'll find <img src="./Toro_camera" width="25"> me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾
 
 <br>
 <img src="./Toro_cheer" width="50%">
@@ -65,9 +65,6 @@ my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these
 <img src="./Ohdatmepureaura_ponytown" height="180"> <sub>🍕 "order please." — Vech | oc</sub>
 <img src="./Jirachi_JAM_ponytown" height="205"> <sub>🌟°. — Jirachi</sub>
 <img src="./Wallter_ponytown" height="180"> <sub>🔨 , Wallter BrickStone — RMK</sub>
-<img src="./Ralsei_Ponytown" height="180"> <sub>Ralse i</sub>
-<img src="./Off_tab_SKIN_ponytown" height="180"> <sub>Off-tab / making ski / AFK</sub>
-
 
 <br>
   <img src="/Swag" width="20%">
