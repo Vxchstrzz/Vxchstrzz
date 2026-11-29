@@ -12,6 +12,8 @@ unfinished
 𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ I'm a sharpsharing ${\color{#2D832C}\text{Griefer}}$ <img src="./Griefer1" width="25"> yumeshipper!!
 <br>
 doubles int w caution ..
+<br>
+<img src="./Fancy_divide" width="100%">
 
  </div>
 <br> 
@@ -56,6 +58,7 @@ OTHER SITES !!!
 <br>
   <img src="/Swag" width="20%">
 <br>
+<img src="./Fancy_divide" width="100%">
 
 <br>
 my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾
