@@ -53,7 +53,7 @@ OTHER SITES !!!
 <div align="center">
 
 <br>
-  <img src="/Swag" width="50%">
+  <img src="/Swag" width="20%">
 <br>
 
 <br>
