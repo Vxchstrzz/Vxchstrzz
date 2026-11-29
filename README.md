@@ -49,15 +49,15 @@ ${\color{#99352E}\text{OTHER SITES !!!}}$
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Ruluko&duration=7000&pause=10&color=99352E&background=C7858500&center=true&vCenter=true&width=435&lines=%22Next+up+in+line%2C+whats+your+order%3F%22;%22..+you..+you+want+WHAT%3F!%22;%22We+dont+SELL+that.%22)](https://git.io/typing-svg)
 
-</div>
-
 <p align="center">
-  <img src="./Pizza_slicee" width="100%">
+  <img src="/Swag" width="100">
+  <img src="/Sparklzzzz" width="100">
+  <img src="/Bad" width="100">
+  <img src="/idciif" width="100">
 </p>
 
-<div align="center">
-
-## ${\color{#99352E}\text{my PT skins!!! you'll find}}$<img src="./Toro_camera" width="25">${\color{#99352E}\textsf{me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾}}$ 
+<br>
+${\color{#99352E}\text{my PT skins!!! you'll find}}$<img src="./Toro_camera" width="25">${\color{#99352E}\textsf{me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾}}$ 
 
 <br>
 <img src="./Toro_cheer" width="50%">
@@ -73,9 +73,11 @@ ${\color{#99352E}\text{OTHER SITES !!!}}$
   <img src="./Heart_pizza" width="100%">
 </p>
 
+<br>
+
 <details align="center">
 <summary><img src="/Green_spin"></summary>
-  
+
 <br>
 
 <h2> ${\color{#99352E}\text{I host some stuff aswell!!}}$
