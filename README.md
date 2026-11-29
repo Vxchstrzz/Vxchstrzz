@@ -84,11 +84,11 @@ my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these
 
 <br>
 
-<h2>I host some stuff aswell!!</h2>
+<h2>I host some stuff aswell!!
 
 <br>
 
-<h2>DW RP( unsure when coming back )</h2>
+DW RP( unsure when coming back 
 <br>
 <img src="./DW_LOBBY" height="200"> <sub> DW lobbyyy..<img src="./Sparkle" width="25"> </sub>
 <img src="./Untitled1302_20261123105707.png" height="200"> <sub> DW toon rooms... <img src="./Sparkle2" width="25"> </sub>
@@ -97,7 +97,7 @@ my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these
 oohhh yo upcoming upcoming
 <br>
 <img src="./MAFIA_MAP" height="200"> <sub> UNFINISHED Mafia.. <img src="./Question_mark" width="25">  </sub>
-
+</h2>
 </details>
 
 </div>
