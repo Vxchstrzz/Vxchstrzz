@@ -24,11 +24,11 @@ doubles int w caution ..
 <img src="./Toro_heart" width="60">
 
 <img src="./Fancy_divide" width="100%">
-</div>
+
 <br>
 
 also my other stuff down there clickclick it
-
+</div>
 <details align="center">
 <summary><img src="./Red_spinny" width="25"></summary>
 
