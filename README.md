@@ -52,7 +52,6 @@ OTHER SITES !!!
   <img src="/Swag" width="100">
   <img src="/Sparklzzzz" width="100">
   <img src="/Bad" width="100">
-  <img src="/Idciif" width="100">
 </p>
 
 <br>
