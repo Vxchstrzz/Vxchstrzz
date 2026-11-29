@@ -19,7 +19,7 @@ doubles int w caution ..
 <div align="center">
 
 <a href="https://vchstrz.atabook.org/?page=1">
-  <img src="./Signata" width="100%">
+  <img src="./Signata" width="50%">
 </a>
 <img src="./Toro_heart" width="25">
 
