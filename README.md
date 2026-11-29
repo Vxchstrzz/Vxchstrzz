@@ -13,8 +13,8 @@
 doubles int w caution ..
 
  </div>
+<br> 
 
-<div align="center">
 
 <div align="center">
 
@@ -24,7 +24,7 @@ doubles int w caution ..
 <img src="./Toro_heart" width="60">
 
 <img src="./Fancy_divide" width="100%">
-
+</div>
 <br>
 
 also my other stuff down there clickclick it
