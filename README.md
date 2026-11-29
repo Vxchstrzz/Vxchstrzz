@@ -3,33 +3,33 @@
 </p>
 
 <div align="center">
-  
-𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ ${\color{#99352E}\text{ call me vechstrz / willow !! }}$ <img src="./Sparkle" width="25">
+
+𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ call me vechstrz / willow !! <img src="./Sparkle" width="25">
 <br>
-𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ ${\color{#99352E}\text{ minor , he/swag/any prns }}$
+𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ minor , he/swag/any prns 
 <br>
-𐔌<img src="./Red_spinny" width="25">🍕𖥻 ׁ ׅ ${\color{#99352E}\text{ I'm a sharpsharing}}$ ${\color{#2D832C}\text{Griefer}}$ <img src="./Griefer1" width="25"> ${\color{#99352E}\text{yumeshipper!!}}$
+𐔌<img src="./Red_spinny" width="25">🍕𖥻 ׁ ׅ I'm a sharpsharing Griefer <img src="./Griefer1" width="25"> yumeshipper!!
 <br>
-${\color{#99352E}\text{doubles int w caution ..}}$
+doubles int w caution ..
 
  </div>
 
 <div align="center">
-  
+
 # <a href="https://vchstrz.atabook.org/?page=1">  SIGN ATA SIGN ATA </a> <img src="./Toro_heart" width="25">
 
 <img src="./Fancy_divide" width="100%">
 
 <br>
 
-${\color{#99352E}\text{also my other stuff down there clickclick it}}$
+also my other stuff down there clickclick it
 
 <details align="center">
 <summary><img src="./Red_spinny" width="25"></summary>
 
 <div align="center">
-${\color{#99352E}\text{OTHER SITES !!!}}$
 
+OTHER SITES !!!
 
 <a href="https://vechluvsgrief.straw.page">[ strawpage ]</a>
 &nbsp; <img src="./Sparkle" width="25"> &nbsp;
@@ -57,7 +57,7 @@ ${\color{#99352E}\text{OTHER SITES !!!}}$
 </p>
 
 <br>
-${\color{#99352E}\text{my PT skins!!! you'll find}}$<img src="./Toro_camera" width="25">${\color{#99352E}\textsf{me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾}}$ 
+my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾
 
 <br>
 <img src="./Toro_cheer" width="50%">
@@ -80,22 +80,20 @@ ${\color{#99352E}\text{my PT skins!!! you'll find}}$<img src="./Toro_camera" wid
 
 <br>
 
-<h2> ${\color{#99352E}\text{I host some stuff aswell!!}}$
-  
+<h2>I host some stuff aswell!!</h2>
+
 <br>
 
-<h2> ${\color{#99352E}\text{DW RP( unsure when coming back )}}$
+<h2>DW RP( unsure when coming back )</h2>
 <br>
 <img src="./DW_LOBBY" height="200"> <sub> DW lobbyyy..<img src="./Sparkle" width="25"> </sub>
 <img src="./Untitled1302_20261123105707.png" height="200"> <sub> DW toon rooms... <img src="./Sparkle2" width="25"> </sub>
 
 <br>
-${\color{#99352E}\text{oohhh yo upcoming upcoming}}$ 
+oohhh yo upcoming upcoming
 <br>
 <img src="./MAFIA_MAP" height="200"> <sub> UNFINISHED Mafia.. <img src="./Question_mark" width="25">  </sub>
 
 </details>
 
 </div>
-
-this is unfinished.... !
