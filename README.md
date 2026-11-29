@@ -26,7 +26,6 @@ doubles int w caution ..
 </a>
 <img src="./Toro_heart" width="60">
 
-<img src="./Fancy_divide" width="100%">
 
 <br>
 
