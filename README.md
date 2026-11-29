@@ -52,9 +52,9 @@ OTHER SITES !!!
 
 <div align="center">
 
-<p>
+<br>
   <img src="/Swag" width="50%">
-</p>
+<br>
 
 <br>
 my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these the most often₍₍⚞(˶˃ ꒳ ˂˶)⚟⁾⁾
