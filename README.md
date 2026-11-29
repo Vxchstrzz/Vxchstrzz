@@ -74,7 +74,7 @@ my PT skins!!! you'll find <img src="./Toro_camera" width="25"> me wearing these
 <br>
 
 <p align="center">
-  <img src="./Heart_pizza" width="100%">
+  <img src="./Curve_divide" width="100%">
 </p>
 
 <br>
