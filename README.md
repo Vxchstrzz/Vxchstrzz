@@ -52,7 +52,7 @@ OTHER SITES !!!
 
 <div align="center">
 
-<p align="center">
+<p>
   <img src="/Swag" width="50%">
 </p>
 
