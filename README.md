@@ -12,6 +12,21 @@ unfinished
 <img src="./Toro_heart" width="60">
 
 <br>
+<details align="center">
+<summary><img src="./Red_spinny" width="25"></summary>
+<div align="center">
+
+𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ call me vechstrz / willow !! <img src="./Sparkle" width="25">
+<br>
+𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ minor , he/swag/any prns 
+<br>
+𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ I'm a sharpsharing ${\color{#2D832C}\text{Griefer}}$ <img src="./Griefer1" width="25"> yumeshipper!!
+<br>
+doubles int w caution ..
+<br>
+
+ </div>
+<br> 
 
 also my other stuff down there clickclick it
 </div>
@@ -82,3 +97,5 @@ oohhh yo upcoming upcoming
 </details>
 
 </div>
+
+</details>
