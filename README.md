@@ -11,9 +11,13 @@ unfinished
 </a>
 <img src="./Toro_heart" width="60">
 
+
+<div> 
+more about me... 
+</div>
 <br>
 <details align="center">
-<summary><img src="./Red_spinny" width="25"></summary>
+<summary><img src="./sparkle" width="25"></summary>
   
 <div align="center">
 
