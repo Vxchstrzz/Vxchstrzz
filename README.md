@@ -34,7 +34,6 @@ also my other stuff down there clickclick it
 <details align="center">
 <summary><img src="./Red_spinny" width="25"></summary>
 
-<div align="center">
 
 OTHER SITES !!!
 
@@ -46,11 +45,10 @@ OTHER SITES !!!
 &nbsp; <img src="./Sparkle" width="25"> &nbsp;
 <a href="https://www.tiktok.com/@no1.grieferfan?_t=ZS-90hbUBA2mfq&_r=1">[ tiktok ]</a>
 
-</div>
+
 
 </details>
 
-</div>
 
 <div align="center">
   
