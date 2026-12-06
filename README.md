@@ -17,7 +17,7 @@ more about me...
 </div>
 <br>
 <details align="center">
-<summary><img src="./Sparkle" width="25"></summary>
+<summary><img src="./Rose" width="25"></summary>
   
 <div align="center">
 
