@@ -14,6 +14,7 @@ unfinished
 <br>
 <details align="center">
 <summary><img src="./Red_spinny" width="25"></summary>
+  
 <div align="center">
 
 𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ call me vechstrz / willow !! <img src="./Sparkle" width="25">
@@ -94,6 +95,7 @@ oohhh yo upcoming upcoming
 <br>
 <img src="./MAFIA_MAP" height="200"> <sub> UNFINISHED Mafia.. <img src="./Question_mark" width="25">  </sub>
 </h2>
+
 </details>
 
 </div>
