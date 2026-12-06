@@ -3,21 +3,6 @@ unfinished
   <img src="./Banerrr" width="100%">
 </p>
 
-<div align="center">
-
-𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ call me vechstrz / willow !! <img src="./Sparkle" width="25">
-<br>
-𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ minor , he/swag/any prns 
-<br>
-𐔌<img src="./Green_spin" width="25">🍕𖥻 ׁ ׅ I'm a sharpsharing ${\color{#2D832C}\text{Griefer}}$ <img src="./Griefer1" width="25"> yumeshipper!!
-<br>
-doubles int w caution ..
-<br>
-<img src="./Fancy_divide" width="100%">
-
- </div>
-<br> 
-
 
 <div align="center">
 
@@ -25,7 +10,6 @@ doubles int w caution ..
   <img src="./Signata" width="20%">
 </a>
 <img src="./Toro_heart" width="60">
-
 
 <br>
 
